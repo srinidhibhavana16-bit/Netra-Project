@@ -1,0 +1,208 @@
+<<<<<<< HEAD
+<html>
+    <head>
+<!--Define character encoding and mobile responsiveness-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<!--Browser tab title-->
+<title>NETRA Robot Monitoring System</title>
+<link rel="stylesheet"href="style.css">
+<script src="script.js"></script>   
+    </head>
+    <body>
+<!--=============HEADER SECTION============-->
+<!-- contains project logo ,navigation,style status and mission button-->
+ <header class="topbar">
+    <div class="brand">
+        <div class="brand-logo">
+            N
+        </div>
+        <div><h1>
+            NETRA
+        </h1>
+    <p>
+        ROBOT MACHINE CONTROL
+    </p></div>
+    </div>
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#fleet">Fleet</a>
+        <a href="#telemetry">Telemetry</a>
+        <a href="#alerts">Alerts</a>
+    
+    </nav>
+    <div class="header-right">
+        <span class="online-dot"></span>
+            <span class="status">Online</span>
+            <strong id="clock">=:</strong>
+            </div>
+            <button id="dispatch-open"type="button">+Dispatch Mission</button>
+ </header>
+ <main class="page"></main>
+ <section class="kpi-grid">
+    
+    <article class="kpi-card">
+        <span>ROVERS ONLINE</span>
+<h2 id=""online-count>4/6</h2>
+<p>Active rover units</p>
+</article>
+<article class="kpi-card">
+    <span>AVERAGES BATTERY LEVEL</span>
+    <h2 id="battery-level">76%</h2>
+    <p>     Fleet battery level</p>
+</article>
+<article class="kpi-card">
+    <span>OPEN ALERTS</span>
+    <h2 id="alert-count">3</h2>
+    <p>Requires attention</p>
+</article>
+<article class="kpi-card">
+    <span>DISTANCE TODAY </span>
+    <h2 id="distance-today">13.6km</h2>
+    <p>Total distance covered today</p>
+</article>
+</section>
+<section id="dashboard" class="section-heading">
+    <div>
+        <h2>Fleet Overview</h2>
+        <p>Monitor all Campus rover activates</p>
+    </div>
+    <span class="live-tag">🟢 LIVE MONITORING</div></span>
+</section>
+<!-- ================== FLEET MANAGEMENT ======================-->
+ <!-- Displays all rovers in a dynamic table-->
+  <section class="panel" id="fleet">
+    <div class="panel-title">
+        <div>
+            <h2>Fleet Management</h2>
+            <p>Campus rover Information</p>
+        </div>
+        <input type="search" id="rover-search" placeholder="Search rover or zone">
+    </div>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Rover ID</th>
+                    <th>ZONE</th>
+                    <th>Status</th>
+                    <th>Battery</th>
+                    <th>Temperature</th>
+                    <th>Sonar Distance</th>
+                    <th>Speed</th>
+                </tr>
+            </thead>
+            <!-- JavaScript dynamicaly inserts rover recordings here-->
+            <tbody id="fleet-body"></tbody>
+        </table>
+    </div>
+    <p class="table-note">Select a rover to view its sensor readings and Telemetry history.</p>
+  </section>
+ </main>
+ <script src="script.js"></script>
+    </body>
+=======
+<html>
+    <head>
+<!--Define character encoding and mobile responsiveness-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<!--Browser tab title-->
+<title>NETRA Robot Monitoring System</title>
+<link rel="stylesheet"href="style.css">
+<script src="script.js"></script>   
+    </head>
+    <body>
+<!--=============HEADER SECTION============-->
+<!-- contains project logo ,navigation,style status and mission button-->
+ <header class="topbar">
+    <div class="brand">
+        <div class="brand-logo">
+            N
+        </div>
+        <div><h1>
+            NETRA
+        </h1>
+    <p>
+        ROBOT MACHINE CONTROL
+    </p></div>
+    </div>
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#fleet">Fleet</a>
+        <a href="#telemetry">Telemetry</a>
+        <a href="#alerts">Alerts</a>
+    
+    </nav>
+    <div class="header-right">
+        <span class="online-dot"></span>
+            <span class="status">Online</span>
+            <strong id="clock">=:</strong>
+            </div>
+            <button id="dispatch-open"type="button">+Dispatch Mission</button>
+ </header>
+ <main class="page"></main>
+ <section class="kpi-grid">
+    
+    <article class="kpi-card">
+        <span>ROVERS ONLINE</span>
+<h2 id=""online-count>4/6</h2>
+<p>Active rover units</p>
+</article>
+<article class="kpi-card">
+    <span>AVERAGES BATTERY LEVEL</span>
+    <h2 id="battery-level">76%</h2>
+    <p>     Fleet battery level</p>
+</article>
+<article class="kpi-card">
+    <span>OPEN ALERTS</span>
+    <h2 id="alert-count">3</h2>
+    <p>Requires attention</p>
+</article>
+<article class="kpi-card">
+    <span>DISTANCE TODAY </span>
+    <h2 id="distance-today">13.6km</h2>
+    <p>Total distance covered today</p>
+</article>
+</section>
+<section id="dashboard" class="section-heading">
+    <div>
+        <h2>Fleet Overview</h2>
+        <p>Monitor all Campus rover activates</p>
+    </div>
+    <span class="live-tag">🟢 LIVE MONITORING</div></span>
+</section>
+<!-- ================== FLEET MANAGEMENT ======================-->
+ <!-- Displays all rovers in a dynamic table-->
+  <section class="panel" id="fleet">
+    <div class="panel-title">
+        <div>
+            <h2>Fleet Management</h2>
+            <p>Campus rover Information</p>
+        </div>
+        <input type="search" id="rover-search" placeholder="Search rover or zone">
+    </div>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Rover ID</th>
+                    <th>ZONE</th>
+                    <th>Status</th>
+                    <th>Battery</th>
+                    <th>Temperature</th>
+                    <th>Sonar Distance</th>
+                    <th>Speed</th>
+                </tr>
+            </thead>
+            <!-- JavaScript dynamicaly inserts rover recordings here-->
+            <tbody id="fleet-body"></tbody>
+        </table>
+    </div>
+    <p class="table-note">Select a rover to view its sensor readings and Telemetry history.</p>
+  </section>
+ </main>
+ <script src="script.js"></script>
+    </body>
+>>>>>>> d5cab9bd215a9670bc85e72a4d019385fe880f38
+</html>
