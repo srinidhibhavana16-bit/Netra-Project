@@ -1,4 +1,3 @@
-HEAD
 const rovers = [
   { id: "R-01", zone: "Library",      status: "Online", battery: 92, temperature: 32, sonar: 120, speed: 1.2, distance: 2.4 },
   { id: "R-02", zone: "Admin block",  status: "Online", battery: 67, temperature: 32, sonar: 110, speed: 1.2, distance: 1.8 },

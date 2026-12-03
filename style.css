@@ -1,52 +1,52 @@
-<<<<<<< HEAD
 *{
     box-sizing: border-box;
     padding: 0;
     margin: 0;
-
 }
 html{
     scroll-behavior: smooth;
 }
 body{
-    background-color: #08111f;
+    background: #08111f;
     color: #edf4ff;
     font-family: Arial, sans-serif;
-    min-height: 100vh;
+    min-height : 100vh;
 }
-button, input, select{
+button, input, select {
     font-family: inherit;
 }
 button{
-    background-color: #287ee8;
+    background: #287ee8;
     border: 0;
     color: white;
     padding: 12px 20px;
+    border-radius: 8px;
     cursor: pointer;
     font-weight: bold;
 }
 button:hover{
-    background:#1765c3;
+    background: #1765c3;
 }
-.topbar{
-    min-height: 82px;
+.topbar {
+    min-height: 82px; 
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap:20px;
-    padding: 15px 4%;
-    background: #111f34;
+    gap: 20px;
+    padding: 15px, 4%;
+    background: #111f43;
     border-bottom: 1px solid #2a3d59;
 }
 .brand{
     display: flex;
-    align-items: center;
+    align-items: centre;
     gap: 12px;
 }
 .brand-logo{
     background: #287ee8;
     border-radius: 10px;
     padding: 12px 16px;
+    font-size: 23px;
     font-weight: bold;
 }
 .brand h1{
@@ -71,7 +71,7 @@ nav a:hover{
 }
 .header-right{
     display: flex;
-    align-items: center;
+    align-items: centre;
     gap: 8px;
     color: #39d6a0;
     font-size: 11px;
@@ -79,8 +79,8 @@ nav a:hover{
 .online-dot{
     width: 9px;
     height: 9px;
-    background-color: #39d6a0;
-    border-radius: 50%;
+    background: #39d6a0;
+    border-radius: 50%; 
 }
 #clock{
     color: white;
@@ -88,10 +88,10 @@ nav a:hover{
     font-family: monospace;
 }
 .page{
-    padding:35px 5%;
+    padding: 35px 5%
 }
 .page p{
-    color: #91a8ca;
+    color: #91a8ca;   
 }
 .kpi-grid{
     display: grid;
@@ -103,14 +103,14 @@ nav a:hover{
     background: #14243a;
     border: 1px solid #2a4262;
     border-radius: 12px;
-}   
+}
 .kpi-card{
     padding: 22px;
     transition: 0.2s;
 }
 .kpi-card:hover{
     border-color: #438cff;
-    transform: translateY(-3px);
+    transition: translateY(-3px);
 }
 .kpi-card span{
     color: #91a8c5;
@@ -118,20 +118,15 @@ nav a:hover{
     letter-spacing: 1px;
     font-weight: bold;
 }
-.kpi-card h2{
-    color: #54a5ff;
-    font-size: 29px;
-    margin: 14px 0 8px;
-}
-.kpi-card p{
-color: #91a8c5;
-font-size: 12px;
-}
-.section-heading{
+.section-heading {
     display: flex;
-    justify-content:space-between;
+    justify-content: space-between;
     align-items: center;
-    margin-bottom:  20px;
+    margin-bottom: 20px;
+}
+.section-heading h2{
+    font-size: 20px;
+    margin-bottom: 8px;
 }
 .section-heading p{
     color: #91a8c5;
@@ -140,7 +135,6 @@ font-size: 12px;
     color: #39d6a0;
     background: #12382f;
     padding: 9px 13px;
-    border-radius: 20px;
     font-size: 11px;
     white-space: nowrap;
 }
@@ -148,7 +142,6 @@ font-size: 12px;
     padding: 22px;
     margin-bottom: 20px;
     min-width: 0;
-    
 }
 .panel-title{
     display: flex;
@@ -169,17 +162,17 @@ font-size: 12px;
     overflow-x: auto;
 }
 table{
-    width: 100%;
+    width:100%;
     min-width: 850px;
-    border-collapse: collapse;
+    border-collapse:collapse;
 }
 .panel-title h2, .panel h2{
     font-size: 17px;
     margin-bottom: 7px;
 }
-.panel-title p{
-    color: #91a8c5;
+.panel-title p {
     font-size: 12px;
+    color: #91a8c5;
 }
 th,td{
     padding: 14px 12px;
@@ -192,221 +185,7 @@ th{
     font-size: 10px;
     letter-spacing: 1px;
 }
-td{
-    color: #dce8f8;
-}
-tbody tr{
-    cursor: pointer;
-}
-tbody tr:hover{
-    background: #1b304b;
-}
-tbody tr.select-row{
-    background: #254568;
-    outline: 1px solid #438cff;
-
-}
-    tbody td:nth-child(3){
-        color: #39d6a0;
-        font-size: bold;
-    
-}
-.table-note, .metric-note{
-    color: #91a8c5;
-    font-size: 12px;
-    margin-top: 12px;
-
-=======
-*{
-    box-sizing: border-box;
-    padding: 0;
-    margin: 0;
-
-}
-html{
-    scroll-behavior: smooth;
-}
-body{
-    background-color: #08111f;
-    color: #edf4ff;
-    font-family: Arial, sans-serif;
-    min-height: 100vh;
-}
-button, input, select{
-    font-family: inherit;
-}
-button{
-    background-color: #287ee8;
-    border: 0;
-    color: white;
-    padding: 12px 20px;
-    cursor: pointer;
-    font-weight: bold;
-}
-button:hover{
-    background:#1765c3;
-}
-.topbar{
-    min-height: 82px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap:20px;
-    padding: 15px 4%;
-    background: #111f34;
-    border-bottom: 1px solid #2a3d59;
-}
-.brand{
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-.brand-logo{
-    background: #287ee8;
-    border-radius: 10px;
-    padding: 12px 16px;
-    font-weight: bold;
-}
-.brand h1{
-    color: #54a5ff;
-    letter-spacing: 3px;
-}
-.brand p{
-    font-size: 9px;
-    color: #91a8c5;
-}
-nav{
-    display: flex;
-    gap: 20px;
-}
-nav a{
-    color: #aebed3;
-    text-decoration: none;
-    font-size: 13px;
-}
-nav a:hover{
-    color: #54a5ff;
-}
-.header-right{
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    color: #39d6a0;
-    font-size: 11px;
-}
-.online-dot{
-    width: 9px;
-    height: 9px;
-    background-color: #39d6a0;
-    border-radius: 50%;
-}
-#clock{
-    color: white;
-    margin-left: 10px;
-    font-family: monospace;
-}
-.page{
-    padding:35px 5%;
-}
-.page p{
-    color: #91a8ca;
-}
-.kpi-grid{
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 16px;
-    margin-bottom: 30px;
-}
-.kpi-card, .panel{
-    background: #14243a;
-    border: 1px solid #2a4262;
-    border-radius: 12px;
-}   
-.kpi-card{
-    padding: 22px;
-    transition: 0.2s;
-}
-.kpi-card:hover{
-    border-color: #438cff;
-    transform: translateY(-3px);
-}
-.kpi-card span{
-    color: #91a8c5;
-    font-size: 10px;
-    letter-spacing: 1px;
-    font-weight: bold;
-}
-.kpi-card h2{
-    color: #54a5ff;
-    font-size: 29px;
-    margin: 14px 0 8px;
-}
-.kpi-card p{
-color: #91a8c5;
-font-size: 12px;
-}
-.section-heading{
-    display: flex;
-    justify-content:space-between;
-    align-items: center;
-    margin-bottom:  20px;
-}
-.section-heading p{
-    color: #91a8c5;
-}
-.live-tag{
-    color: #39d6a0;
-    background: #12382f;
-    padding: 9px 13px;
-    border-radius: 20px;
-    font-size: 11px;
-    white-space: nowrap;
-}
-.panel{
-    padding: 22px;
-    margin-bottom: 20px;
-    min-width: 0;
-    
-}
-.panel-title{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 20px;
-}
-#rover-search, .metric-heading select{
-    background: #0b1627;
-    border: 1px solid #2a4262;
-    color: white;
-    padding: 10px;
-    border-radius: 7px;
-}
-.table-container{
-    width: 100%;
-    overflow-x: auto;
-}
-table{
-    width: 100%;
-    min-width: 850px;
-    border-collapse: collapse;
-}
-.panel-title h2, .panel h2{
-    font-size: 17px;
-    margin-bottom: 7px;
-}
-.panel-title p{
-    color: #91a8c5;
-    font-size: 12px;
-}
-th,td{
-    padding: 14px 12px;
-    text-align: left;
-    border-bottom: 1px solid #2a4262;
-    font-size: 12px;
-}
 th{
-    color: #91a8c5;
     font-size: 10px;
     letter-spacing: 1px;
 }
@@ -419,20 +198,16 @@ tbody tr{
 tbody tr:hover{
     background: #1b304b;
 }
-tbody tr.select-row{
-    background: #254568;
+tbody tr.selected-row{
+    background: #438cff;
     outline: 1px solid #438cff;
-
 }
-    tbody td:nth-child(3){
-        color: #39d6a0;
-        font-size: bold;
-    
+tbody td:nth-child(5){
+    color: #39d6a0;
+    font-weight: bold;
 }
 .table-note, .metric-note{
     color: #91a8c5;
     font-size: 12px;
     margin-top: 12px;
-
->>>>>>> d5cab9bd215a9670bc85e72a4d019385fe880f38
 }
