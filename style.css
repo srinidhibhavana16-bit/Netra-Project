@@ -200,7 +200,7 @@ tbody tr:hover{
 }
 tbody tr.selected-row{
     background: #438cff;
-    outline: 1px solid #438cff;
+    outline: 1px solid #438cfe;
 }
 tbody td:nth-child(5){
     color: #39d6a0;
